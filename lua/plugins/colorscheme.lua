@@ -1,5 +1,6 @@
 return {
-  "folke/tokyonight.nvim",
-  lazy = true,
-  opts = { style = "night" },
+  {
+    "EdenEast/nightfox.nvim",
+    lazy = false, -- Load immediately
+  },
 }
